@@ -1,0 +1,23 @@
+{
+  "command": [
+    "pwsh",
+    "-NoProfile",
+    "-File",
+    "app.ps1"
+  ],
+  "expected": {
+    "total": 3,
+    "findings": [
+      {
+        "path": "assets/ui/icons/current/mark.svg",
+        "depth": 4,
+        "characters": 32
+      },
+      {
+        "path": "release/notes/overview-and-history.md",
+        "depth": 2,
+        "characters": 37
+      }
+    ]
+  }
+}

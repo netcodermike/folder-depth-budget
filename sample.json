@@ -1,0 +1,9 @@
+{
+  "max_depth": 2,
+  "max_characters": 24,
+  "paths": [
+    "docs/guide.md",
+    "assets/ui/icons/current/mark.svg",
+    "release/notes/overview-and-history.md"
+  ]
+}

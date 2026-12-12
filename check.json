@@ -7,6 +7,8 @@
   ],
   "expected": {
     "total": 3,
+    "deepest": 4,
+    "longest": 37,
     "findings": [
       {
         "path": "assets/ui/icons/current/mark.svg",
